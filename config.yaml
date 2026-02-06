@@ -1,0 +1,4 @@
+steps:
+  - id: "Scanly"
+    env: # Or as an environment variable
+      weather_api_secret: ${{ secrets.WEATHER_API_KEY }}

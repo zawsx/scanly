@@ -1,5 +1,5 @@
-import { CONFIG } from '../config.js';
-const BASE_URL = `https://api.openweathermap.org/data/2.5/weather?&appid=${CONFIG.WEATHER_API_KEY}&units=metric&q=`;
+// import { CONFIG } from '../config.js';
+const BASE_URL = `https://api.openweathermap.org/data/2.5/weather?&appid=${"fe4e693eb4eb5e092ef4815a819fa89e"}&units=metric&q=`;
 
 const cityName = document.getElementById('location-input'); const searchButton = document.getElementById('search-btn'); const weatherIcon = document.getElementById('weather-icon');
 const locationBtn = document.getElementById('locationBtn'); const weatherInfo = document.getElementById('weatherInfo'); 
