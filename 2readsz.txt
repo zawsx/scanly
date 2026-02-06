@@ -1,0 +1,9 @@
+https://discuss.google.dev/t/can-appsheet-create-glassmorphism-effects-like-figma/326484
+https://www.freecodecamp.org/news/implement-a-service-worker-with-workbox-in-a-pwa/
+https://web.dev/learn/pwa/workbox
+https://github.com/LolaVictoria/weatherly/tree/main
+https://www.npmjs.com/package/pwa-asset-generator npx pwa-asset-generator HFlogo.png ./images/assets -m manifest.json -i index.htm
+
+Example of API call:
+api.openweathermap.org/data/2.5/weather?q=London,uk&APPID=fe4e693eb4eb5e092ef4815a819fa89e
+
